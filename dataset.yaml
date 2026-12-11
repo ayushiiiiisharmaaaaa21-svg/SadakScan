@@ -1,0 +1,7 @@
+names:
+- pothole
+nc: 1
+path: C:/Users/ayush/Desktop/SadakScan/archive (10)/BharatPotHole/BharatPotHole
+test: C:/Users/ayush/Desktop/SadakScan/archive (10)/BharatPotHole/BharatPotHole/test/images
+train: C:/Users/ayush/Desktop/SadakScan/archive (10)/BharatPotHole/BharatPotHole/train/images
+val: C:/Users/ayush/Desktop/SadakScan/archive (10)/BharatPotHole/BharatPotHole/valid/images

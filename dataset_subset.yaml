@@ -1,0 +1,6 @@
+path: C:/Users/ayush/Desktop/SadakScan
+train: subset_train.txt
+val: subset_val.txt
+nc: 1
+names:
+  - pothole
